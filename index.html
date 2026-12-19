@@ -514,9 +514,40 @@
     }
 
     .pkg-sub {
-      font-size: 0.86rem;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    .pkg-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.82rem;
       color: var(--ink-muted);
-      min-height: 40px;
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 4px;
+    }
+
+    .pkg-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      line-height: 1.45;
+    }
+
+    .pkg-list li::before {
+      content: "✓";
+      color: var(--gold);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .pkg-list li.base {
+      color: var(--gold);
+      font-weight: 600;
     }
 
     .pkg-card .btn {
@@ -755,7 +786,7 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <span class="hero-tag">✦ Flagship Web Showcase</span>
+        <span class="hero-tag">✦ Premium Website Design</span>
         <h1>Your business deserves a <span>better website.</span></h1>
         <p class="hero-sub">Premium, mobile-friendly websites engineered to turn Instagram, Google Maps, and search visitors into WhatsApp bookings — with one-time pricing and zero monthly lock-in.</p>
         <div class="hero-actions">
@@ -854,6 +885,12 @@
             <span class="pkg-tier">Starter</span>
             <div class="pkg-price">₹1,499</div>
             <p class="pkg-sub">Essential One-Page Website</p>
+            <ul class="pkg-list">
+              <li>1-page mobile-friendly brochure</li>
+              <li>Core services &amp; price list</li>
+              <li>Business photos &amp; address</li>
+              <li>Direct WhatsApp enquiry button</li>
+            </ul>
             <a href="https://wa.me/918594822012?text=Hi%20InkVeda%2C%20I%20want%20the%20Starter%20Website%20Package%20(%E2%82%B91%2C499)." target="_blank" rel="noopener" class="btn btn-outline">Choose Starter</a>
           </article>
 
@@ -861,6 +898,13 @@
             <span class="pkg-tier">Basic</span>
             <div class="pkg-price">₹2,999</div>
             <p class="pkg-sub">Complete Business Website</p>
+            <ul class="pkg-list">
+              <li class="base">Everything in Starter, plus:</li>
+              <li>Multi-section layout &amp; gallery</li>
+              <li>Google Maps &amp; social links</li>
+              <li>Structured WhatsApp enquiry form</li>
+              <li>Hours, about &amp; team section</li>
+            </ul>
             <a href="https://wa.me/918594822012?text=Hi%20InkVeda%2C%20I%20want%20the%20Basic%20Website%20Package%20(%E2%82%B92%2C999)." target="_blank" rel="noopener" class="btn btn-outline">Choose Basic</a>
           </article>
 
@@ -868,7 +912,14 @@
             <span class="pkg-pill">Most Popular</span>
             <span class="pkg-tier">Standard</span>
             <div class="pkg-price">₹4,999</div>
-            <p class="pkg-sub">Interactive Features + Enquiry Form</p>
+            <p class="pkg-sub">Interactive Features + Booking</p>
+            <ul class="pkg-list">
+              <li class="base">Everything in Basic, plus:</li>
+              <li>Price estimate calculator or combo builder</li>
+              <li>Search bar &amp; category filter tabs</li>
+              <li>Pre-filled WhatsApp booking slip</li>
+              <li>Before/After or interactive preview</li>
+            </ul>
             <a href="https://wa.me/918594822012?text=Hi%20InkVeda%2C%20I%20want%20the%20Standard%20Website%20Package%20(%E2%82%B94%2C999)." target="_blank" rel="noopener" class="btn btn-gold">Choose Standard →</a>
           </article>
 
@@ -876,7 +927,14 @@
             <span class="pkg-pill muted">Best Value</span>
             <span class="pkg-tier">Premium</span>
             <div class="pkg-price">₹7,999</div>
-            <p class="pkg-sub">Enhanced Website + Business Support</p>
+            <p class="pkg-sub">Enhanced Build + Priority Support</p>
+            <ul class="pkg-list">
+              <li class="base">Everything in Standard, plus:</li>
+              <li>Custom concept / idea generator tool</li>
+              <li>Full custom animations &amp; polish</li>
+              <li>SEO schema &amp; Google Maps setup</li>
+              <li>Priority launch &amp; 1-year support</li>
+            </ul>
             <a href="https://wa.me/918594822012?text=Hi%20InkVeda%2C%20I%20want%20the%20Premium%20Website%20Package%20(%E2%82%B97%2C999)." target="_blank" rel="noopener" class="btn btn-outline">Choose Premium</a>
           </article>
         </div>
@@ -925,9 +983,9 @@
             <span class="kicker">Connect With InkVeda</span>
             <p style="font-size:0.9rem; color:var(--ink-muted);">See weekly drops, UI breakdowns, and client launches before booking.</p>
             <div class="social-links">
-              <a href="https://wa.me/918594822012?text=Hi%20InkVeda%2C%20I%20want%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Direct (8594822012) →</a>
-              <a href="https://www.instagram.com/inkveda.studio?jplx=MXhvbnZqNzhkam15aQ==" target="_blank" rel="noopener" class="btn btn-outline">Instagram (@inkveda.studio) →</a>
-              <a href="https://www.threads.com/@inkveda.studio" target="_blank" rel="noopener" class="btn btn-outline">Threads (@inkveda.studio) →</a>
+              <a href="https://wa.me/918594822012?text=Hi%20InkVeda%2C%20I%20want%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-wa">Chat on WhatsApp →</a>
+              <a href="https://www.instagram.com/inkveda.studio?jplx=MXhvbnZqNzhkam15aQ==" target="_blank" rel="noopener" class="btn btn-outline">Follow on Instagram →</a>
+              <a href="https://www.threads.com/@inkveda.studio" target="_blank" rel="noopener" class="btn btn-outline">Follow on Threads →</a>
             </div>
           </div>
         </div>
@@ -938,9 +996,9 @@
       <div class="container">
         <div class="cta-banner">
           <h3>Let's build your business website</h3>
-          <div class="cta-meta">
-            <div>WhatsApp: <a href="https://wa.me/918594822012" target="_blank" rel="noopener" style="text-decoration:underline;">8594822012</a></div>
-            <div><a href="https://inkvedastudio.vercel.app/" target="_blank" rel="noopener" style="text-decoration:underline;">inkvedastudio.vercel.app</a></div>
+          <div class="cta-meta" style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://wa.me/918594822012?text=Hi%20InkVeda%2C%20I%20want%20to%20build%20a%20website%20for%20my%20business." target="_blank" rel="noopener" class="btn" style="background:#08080A; color:#F5B81D;">Chat on WhatsApp →</a>
+            <a href="#packages" class="btn" style="background:rgba(8,8,10,0.12); color:#08080A; border:1px solid rgba(8,8,10,0.28);">Compare Packages</a>
           </div>
         </div>
       </div>
